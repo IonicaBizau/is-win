@@ -16,6 +16,7 @@
   "license": "MIT",
   "version": "1.0.12",
   "main": "lib/index.js",
+  "types": "lib/index.d.ts",
   "scripts": {
     "test": "node test"
   },
