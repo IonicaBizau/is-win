@@ -2,7 +2,8 @@
 
 You can see below the API reference of this module.
 
-### `isWin()`
+### `isWin()` <sup><small><kbd>function</kbd></small></sup>
+
 Check if the machine is running Windows or not.
 
 #### Return
